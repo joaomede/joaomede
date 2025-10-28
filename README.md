@@ -34,6 +34,12 @@ I'm a technology enthusiast focused on systems development, with a postgraduate 
 
 ### 🧩 Featured Projects
 
+#### 🤖 AI & Machine Learning
+
+- **[LangGraph Supervised Quickstart](https://github.com/joaomede/langgraph-supervised-quickstart)**  
+  _Python + LangGraph + OpenAI + Docker_ — Multi-agent supervisor system with LLM-based routing to specialist agents.  
+  Implements supervisor pattern with text analysis and data processing agents, featuring interactive CLI and comprehensive Docker support.
+
 #### 🔍 Frontend & Fullstack
 
 - **[GitHub Manager Explore](https://github.com/joaomede/github-manager-explore)**  
