@@ -1,17 +1,18 @@
 <h1 align="center">João Medeiros</h1>
 <p align="center">
-  <em>System Architect • Data Scientist</em>
+  <em>AI Engineer • Data Scientist • System Architect</em>
 </p>
 
 ---
 
 ### 🧠 About Me
 
-I'm a technology enthusiast focused on systems development, with a postgraduate degree in **Data Science – Analysis and Statistics**. I'm passionate about exploring new ideas, working with modern stacks, and building robust, scalable solutions with attention to testing and clean architecture.
+I build AI systems end to end: LLM agents and multi-agent workflows, model training with PyTorch and Hugging Face, and the software that puts them to work. I hold a postgraduate degree in **Data Science – Analysis and Statistics**, and I bring years of full stack development to it, with attention to testing and clean architecture.
 
 - 🎓 Postgraduate in Data Science: Analysis & Statistics
-- 🌱 Always learning: Modern frontend, modular backend, scalable architecture, and data engineering.
-- 🤝 Open to collaboration in: Vue.js, REST/GraphQL APIs, unit/integration testing, and data-driven applications.
+- 🤖 Current focus: AI agents (LangGraph, LangChain, Claude, OpenAI) and machine learning (PyTorch, Hugging Face)
+- 📦 Open source: maintainer of [vue3-json-editor](https://github.com/joaomede/vue3-json-editor) and [vue3-xlsx](https://github.com/joaomede/vue3-xlsx) on npm
+- 🤝 Open to collaboration in: AI agents, ML pipelines and data-driven applications
 - 🌐 Website: [joaomede.github.io](https://joaomede.github.io/)
 - 😄 Pronouns: **He/Him** | **Ele/Dele**
 
@@ -54,18 +55,18 @@ I'm a technology enthusiast focused on systems development, with a postgraduate 
 #### 🤖 AI & Machine Learning
 
 - **[LangGraph Supervised Quickstart](https://github.com/joaomede/langgraph-supervised-quickstart)**  
-  _Python + LangGraph + OpenAI + Docker_ — Multi-agent supervisor system with LLM-based routing to specialist agents.  
-  Implements supervisor pattern with text analysis and data processing agents, featuring interactive CLI and comprehensive Docker support.
+  _Python + LangGraph v1 + OpenAI + Docker_ — A minimal, runnable example of the multi-agent supervisor pattern.  
+  A supervisor LLM routes each request to a text agent or a data agent through tool handoffs, then writes the final answer. Comes with an interactive CLI, optional LangSmith tracing and a Docker setup.
 
 #### 🛠️ Libraries & SDKs
 
 - **[vue3-xlsx](https://github.com/joaomede/vue3-xlsx)**  
-  Migration from Vue 2.x to 3.x for XLSX export utility.  
+  Read and create spreadsheets in Vue 3: a Vue wrapper around SheetJS, ported from vue-xlsx.  
   [![downloads](https://img.shields.io/npm/dm/vue3-xlsx?color=42b883&label=downloads)](https://www.npmjs.com/package/vue3-xlsx)
   [![npm](https://img.shields.io/npm/v/vue3-xlsx?color=42b883)](https://www.npmjs.com/package/vue3-xlsx)
 
 - **[vue3-json-editor](https://github.com/joaomede/vue3-json-editor)**  
-  Visual JSON editor using Vue 3 with full schema support.  
+  JSON editor component for Vue 3: view, edit, format and validate JSON in tree, code, form, text and view modes.  
   [![downloads](https://img.shields.io/npm/dm/vue3-json-editor?color=42b883&label=downloads)](https://www.npmjs.com/package/vue3-json-editor)
   [![npm](https://img.shields.io/npm/v/vue3-json-editor?color=42b883)](https://www.npmjs.com/package/vue3-json-editor)
   [![stars](https://img.shields.io/github/stars/joaomede/vue3-json-editor?color=42b883)](https://github.com/joaomede/vue3-json-editor/stargazers)
