@@ -17,6 +17,15 @@ I build AI systems end to end: LLM agents and multi-agent workflows, model train
 
 ---
 
+### Articles
+
+- **[Speech to text for voice agents: 15 services measured in Portuguese](https://joaomede.github.io/blog/speech-to-text-for-voice-agents/)**  
+  Where STT fits in a voice agent, the partial + final pattern, how to hide the latency, and a comparison of 15 speech-to-text services in Brazilian Portuguese.
+
+More on [joaomede.github.io](https://joaomede.github.io/) · [RSS](https://joaomede.github.io/rss.xml)
+
+---
+
 ### Tech Stack
 
 **AI & Machine Learning**  
