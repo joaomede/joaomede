@@ -51,9 +51,6 @@ I'm a technology enthusiast focused on systems development, with a postgraduate 
 - **[GitHub Manager Explore](https://github.com/joaomede/github-manager-explore)**  
   _Vue 3 + TSX + GraphQL + Apollo_ — Rich interface for exploring users and repositories via GitHub GraphQL API.
 
-- **[Api Doc](https://github.com/joaomede/Api-Doc)**  
-  _Quasar + Express + Docker_ — Dynamic API documentation system with a frontend manager.
-
 - **[Auto Docker Deploy](https://github.com/joaomede/Auto-Deploy-Docker)**  
   _Vue + TS + Docker_ — Local deployment pipeline integrated with Docker environments.
 
@@ -68,9 +65,6 @@ I'm a technology enthusiast focused on systems development, with a postgraduate 
 
 - **[vue3-json-editor](https://github.com/joaomede/vue3-json-editor)**  
   Visual JSON editor using Vue 3 with full schema support.
-
-- **[api-doc-js-sdk](https://github.com/joaomede/api-doc-js-sdk)**  
-  JS SDK to consume the **Api Doc** APIs — PostgreSQL + Jest tested.
 
 - **[resp-express](https://github.com/joaomede/resp-express)**  
   Structured response boilerplate for NodeJS APIs with full test suite.
