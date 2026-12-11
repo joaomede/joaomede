@@ -74,9 +74,6 @@ I'm a technology enthusiast focused on systems development, with a postgraduate 
 - **[Vue CDN CRUD Example](https://github.com/joaomede/Vue-CDN-Vuetify-CrudExample)**  
   Lightweight CRUD using Vue via CDN — focuses on deep reactivity and Vuetify 2.
 
-- **[Checklist Pessoal - Quasar](https://github.com/joaomede/ChecklistPessoal-Quasar)**  
-  Personal task list using local storage and modern Quasar UI.
-
 - **[QuickStart Vue 3 TSX](https://github.com/joaomede/QuickStart-Vuejs-3-TSX)**  
   Minimal template using Vue 3 + TSX to kickstart new projects.
 
