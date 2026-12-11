@@ -10,7 +10,7 @@
 I build AI systems end to end: LLM agents and multi-agent workflows, model training with PyTorch and Hugging Face, and the software that puts them to work. I hold a postgraduate degree in **Data Science – Analysis and Statistics**, and I bring years of full stack development to it, with attention to testing and clean architecture.
 
 - Postgraduate in Data Science: Analysis & Statistics
-- Current focus: AI agents (LangGraph, LangChain), generative AI for image, audio and video and machine learning (PyTorch, Hugging Face)
+- Current focus: AI agents (LangGraph, LangChain), machine learning (PyTorch, Hugging Face) and generative AI for image, audio and video
 - Open source: maintainer of [vue3-json-editor](https://github.com/joaomede/vue3-json-editor) and [vue3-xlsx](https://github.com/joaomede/vue3-xlsx) on npm
 - Open to collaboration in: AI agents, ML pipelines and data-driven applications
 - Website: [joaomede.github.io](https://joaomede.github.io/)
