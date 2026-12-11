@@ -10,7 +10,7 @@
 I build AI systems end to end: LLM agents and multi-agent workflows, model training with PyTorch and Hugging Face, and the software that puts them to work. I hold a postgraduate degree in **Data Science – Analysis and Statistics**, and I bring years of full stack development to it, with attention to testing and clean architecture.
 
 - Postgraduate in Data Science: Analysis & Statistics
-- Current focus: AI agents (LangGraph, LangChain, Claude, OpenAI) and machine learning (PyTorch, Hugging Face)
+- Current focus: AI agents (LangGraph, LangChain, OpenAI) and machine learning (PyTorch, Hugging Face)
 - Open source: maintainer of [vue3-json-editor](https://github.com/joaomede/vue3-json-editor) and [vue3-xlsx](https://github.com/joaomede/vue3-xlsx) on npm
 - Open to collaboration in: AI agents, ML pipelines and data-driven applications
 - Website: [joaomede.github.io](https://joaomede.github.io/)
@@ -26,7 +26,6 @@ I build AI systems end to end: LLM agents and multi-agent workflows, model train
 ![LangChain](https://img.shields.io/badge/-LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white)
 ![LangGraph](https://img.shields.io/badge/-LangGraph-1C3C3C?style=flat&logo=langgraph&logoColor=white)
 ![OpenAI](https://img.shields.io/badge/-OpenAI-412991?style=flat&logo=openai&logoColor=white)
-![Claude](https://img.shields.io/badge/-Claude-D97757?style=flat&logo=claude&logoColor=white)
 
 **Data**  
 ![Pandas](https://img.shields.io/badge/-Pandas-150458?style=flat&logo=pandas&logoColor=white)
