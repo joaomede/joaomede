@@ -5,22 +5,21 @@
 
 ---
 
-### 🧠 About Me
+### About Me
 
 I build AI systems end to end: LLM agents and multi-agent workflows, model training with PyTorch and Hugging Face, and the software that puts them to work. I hold a postgraduate degree in **Data Science – Analysis and Statistics**, and I bring years of full stack development to it, with attention to testing and clean architecture.
 
-- 🎓 Postgraduate in Data Science: Analysis & Statistics
-- 🤖 Current focus: AI agents (LangGraph, LangChain, Claude, OpenAI) and machine learning (PyTorch, Hugging Face)
-- 📦 Open source: maintainer of [vue3-json-editor](https://github.com/joaomede/vue3-json-editor) and [vue3-xlsx](https://github.com/joaomede/vue3-xlsx) on npm
-- 🤝 Open to collaboration in: AI agents, ML pipelines and data-driven applications
-- 🌐 Website: [joaomede.github.io](https://joaomede.github.io/)
-- 😄 Pronouns: **He/Him** | **Ele/Dele**
+- Postgraduate in Data Science: Analysis & Statistics
+- Current focus: AI agents (LangGraph, LangChain, Claude, OpenAI) and machine learning (PyTorch, Hugging Face)
+- Open source: maintainer of [vue3-json-editor](https://github.com/joaomede/vue3-json-editor) and [vue3-xlsx](https://github.com/joaomede/vue3-xlsx) on npm
+- Open to collaboration in: AI agents, ML pipelines and data-driven applications
+- Website: [joaomede.github.io](https://joaomede.github.io/)
 
 ---
 
-### 🧰 Tech Stack
+### Tech Stack
 
-**🤖 AI & Machine Learning**  
+**AI & Machine Learning**  
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
 ![Hugging Face](https://img.shields.io/badge/-Hugging%20Face-FFD21E?style=flat&logo=huggingface&logoColor=black)
@@ -29,12 +28,12 @@ I build AI systems end to end: LLM agents and multi-agent workflows, model train
 ![OpenAI](https://img.shields.io/badge/-OpenAI-412991?style=flat&logo=openai&logoColor=white)
 ![Claude](https://img.shields.io/badge/-Claude-D97757?style=flat&logo=claude&logoColor=white)
 
-**📊 Data**  
+**Data**  
 ![Pandas](https://img.shields.io/badge/-Pandas-150458?style=flat&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/-NumPy-013243?style=flat&logo=numpy&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-336791?style=flat&logo=postgresql&logoColor=white)
 
-**⚙️ Backend & Infra**  
+**Backend & Infra**  
 ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat&logo=docker&logoColor=white)
 ![AWS](https://img.shields.io/badge/-AWS-232F3E?style=flat&logo=amazon-aws&logoColor=white)
 ![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat&logo=node.js&logoColor=white)
@@ -42,7 +41,7 @@ I build AI systems end to end: LLM agents and multi-agent workflows, model train
 ![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=flat&logo=graphql&logoColor=white)
 ![Jest](https://img.shields.io/badge/-Jest-C21325?style=flat&logo=jest&logoColor=white)
 
-**🎨 Frontend**  
+**Frontend**  
 ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
 ![VueJS](https://img.shields.io/badge/-Vue.js-4FC08D?style=flat&logo=vue.js&logoColor=white)
 ![Quasar](https://img.shields.io/badge/-Quasar-1976D2?style=flat&logo=quasar&logoColor=white)
@@ -50,15 +49,15 @@ I build AI systems end to end: LLM agents and multi-agent workflows, model train
 
 ---
 
-### 🧩 Featured Projects
+### Featured Projects
 
-#### 🤖 AI & Machine Learning
+#### AI & Machine Learning
 
 - **[LangGraph Supervised Quickstart](https://github.com/joaomede/langgraph-supervised-quickstart)**  
   _Python + LangGraph v1 + OpenAI + Docker_ — A minimal, runnable example of the multi-agent supervisor pattern.  
   A supervisor LLM routes each request to a text agent or a data agent through tool handoffs, then writes the final answer. Comes with an interactive CLI, optional LangSmith tracing and a Docker setup.
 
-#### 🛠️ Libraries & SDKs
+#### Libraries & SDKs
 
 - **[vue3-xlsx](https://github.com/joaomede/vue3-xlsx)**  
   Read and create spreadsheets in Vue 3: a Vue wrapper around SheetJS, ported from vue-xlsx.  
@@ -73,11 +72,7 @@ I build AI systems end to end: LLM agents and multi-agent workflows, model train
 
 ---
 
-### 💬 Connect with Me
+### Contact
 
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joaomede/)  
 [![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/joaomede)
-
----
-
-<p align="center">🚧 Always evolving... more projects coming soon! 🚀</p>
