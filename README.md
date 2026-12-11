@@ -10,7 +10,7 @@
 I build AI systems end to end: LLM agents and multi-agent workflows, model training with PyTorch and Hugging Face, and the software that puts them to work. I hold a postgraduate degree in **Data Science – Analysis and Statistics**, and I bring years of full stack development to it, with attention to testing and clean architecture.
 
 - Postgraduate in Data Science: Analysis & Statistics
-- Current focus: AI agents (LangGraph, LangChain, OpenAI) and machine learning (PyTorch, Hugging Face)
+- Current focus: AI agents (LangGraph, LangChain), generative AI for image, audio and video and machine learning (PyTorch, Hugging Face)
 - Open source: maintainer of [vue3-json-editor](https://github.com/joaomede/vue3-json-editor) and [vue3-xlsx](https://github.com/joaomede/vue3-xlsx) on npm
 - Open to collaboration in: AI agents, ML pipelines and data-driven applications
 - Website: [joaomede.github.io](https://joaomede.github.io/)
@@ -25,7 +25,11 @@ I build AI systems end to end: LLM agents and multi-agent workflows, model train
 ![Hugging Face](https://img.shields.io/badge/-Hugging%20Face-FFD21E?style=flat&logo=huggingface&logoColor=black)
 ![LangChain](https://img.shields.io/badge/-LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white)
 ![LangGraph](https://img.shields.io/badge/-LangGraph-1C3C3C?style=flat&logo=langgraph&logoColor=white)
-![OpenAI](https://img.shields.io/badge/-OpenAI-412991?style=flat&logo=openai&logoColor=white)
+![LLMs](https://img.shields.io/badge/-LLMs-412991?style=flat)
+![Generative AI](https://img.shields.io/badge/-Generative%20AI-6A1B9A?style=flat)
+![Image Generation](https://img.shields.io/badge/-Image%20Generation-AD1457?style=flat)
+![Audio Generation](https://img.shields.io/badge/-Audio%20Generation-00838F?style=flat)
+![Video Generation](https://img.shields.io/badge/-Video%20Generation-D84315?style=flat)
 
 **Data**  
 ![Pandas](https://img.shields.io/badge/-Pandas-150458?style=flat&logo=pandas&logoColor=white)
