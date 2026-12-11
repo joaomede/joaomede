@@ -46,18 +46,6 @@ I'm a technology enthusiast focused on systems development, with a postgraduate 
   _Python + LangGraph + OpenAI + Docker_ — Multi-agent supervisor system with LLM-based routing to specialist agents.  
   Implements supervisor pattern with text analysis and data processing agents, featuring interactive CLI and comprehensive Docker support.
 
-#### 🔍 Frontend & Fullstack
-
-- **[GitHub Manager Explore](https://github.com/joaomede/github-manager-explore)**  
-  _Vue 3 + TSX + GraphQL + Apollo_ — Rich interface for exploring users and repositories via GitHub GraphQL API.
-
-- **[Auto Docker Deploy](https://github.com/joaomede/Auto-Deploy-Docker)**  
-  _Vue + TS + Docker_ — Local deployment pipeline integrated with Docker environments.
-
-- **[GPT Multi Agents](https://github.com/joaomede/gpt-multi-agents)**  
-  _Vue + LLM + Local State Caching_ — Multi-agent contextual chatroom where users interact with distinct AI personas.  
-  Each agent receives the full conversation history, including previous answers and agent identities, enabling consistent and specialized contextual responses.
-
 #### 🛠️ Libraries & SDKs
 
 - **[vue3-xlsx](https://github.com/joaomede/vue3-xlsx)**  
@@ -65,20 +53,6 @@ I'm a technology enthusiast focused on systems development, with a postgraduate 
 
 - **[vue3-json-editor](https://github.com/joaomede/vue3-json-editor)**  
   Visual JSON editor using Vue 3 with full schema support.
-
-- **[resp-express](https://github.com/joaomede/resp-express)**  
-  Structured response boilerplate for NodeJS APIs with full test suite.
-
-#### 🧪 Educational & Templates
-
-- **[Vue CDN CRUD Example](https://github.com/joaomede/Vue-CDN-Vuetify-CrudExample)**  
-  Lightweight CRUD using Vue via CDN — focuses on deep reactivity and Vuetify 2.
-
-- **[QuickStart Vue 3 TSX](https://github.com/joaomede/QuickStart-Vuejs-3-TSX)**  
-  Minimal template using Vue 3 + TSX to kickstart new projects.
-
-- **[Docker Monitor (Azure Function)](https://github.com/joaomede/docker-monitor-azure-function)**  
-  Remote Docker monitoring using Azure Functions (serverless).
 
 ---
 
